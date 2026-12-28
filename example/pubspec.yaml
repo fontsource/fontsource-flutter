@@ -1,30 +1,26 @@
-name: fontsource_example
-description: Fontsource example project.
-publish_to: 'none'
+name: example
+description: 'A new Flutter project.'
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
 
 environment:
-  sdk: '>=2.17.0 <3.0.0'
+  sdk: ^3.14.0
 
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.5
+  material_ui: ^1.1.0
   fontsource:
     path: ../
-  fontsource_gen:
-    path: .fontsource
 
 dev_dependencies:
-  flutter_test:
-    sdk: flutter
-  flutter_lints: ^2.0.1
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
-
-fontsource:
   fonts:
-    alex-brush:
-      subsets: all
-      weights: [400]
-      styles: [normal]
+    - family: Alex Brush
+      fonts:
+        - asset: .fontsource/static/alex-brush/latin-400-normal.ttf
+          weight: 400
