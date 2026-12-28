@@ -1,6 +1,5 @@
 import 'package:fontsource/src/utils.dart';
 import 'package:yaml/yaml.dart';
-import 'package:yaml_edit/yaml_edit.dart';
 
 class PubspecFont {
   new({required this.family, required this.fonts});
@@ -140,7 +139,6 @@ class FontAssetVariant {
     if (fileExt != 'ttf') return null;
 
     final fileNameSplit = fileNameRestStr.split('-');
-    print(fileNameSplit);
     if (fileNameSplit.length < 3) return null;
 
     // Some subsets contain hyphens in their ids

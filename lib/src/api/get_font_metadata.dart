@@ -93,17 +93,9 @@ Future<FontMetadata?> getFontMetadata(String id) async {
 
   final response = await http.get(url);
 
-  if (response.statusCode == 404) {
-    return null;
-  } else if (response.statusCode >= 400) {
-    var message = 'Request failed with status ${response.statusCode}';
+  if (response.statusCode == 404) return null;
 
-    if (response.reasonPhrase != null) {
-      message = '$message: ${response.reasonPhrase}';
-    }
-
-    throw http.ClientException(message, url);
-  }
+  checkResponseSuccess(url, response);
 
   final json = jsonDecode(response.body) as JsonMap;
 
