@@ -7,7 +7,9 @@ String cwdJoin(String path) {
 }
 
 void clearDirectory(String path) {
-  Directory dir = Directory(path);
+  final dir = Directory(path);
   if (dir.existsSync()) dir.deleteSync(recursive: true);
   dir.createSync(recursive: true);
 }
+
+typedef JsonMap = Map<String, Object?>;

@@ -1,1 +1,1 @@
-const apiUrl = 'https://api.fontsource.org';
+const fontsourceApiHost = 'api.fontsource.org';
