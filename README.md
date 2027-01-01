@@ -1,6 +1,6 @@
 # Fontsource for Flutter
 
-Easily add Fontsource fonts to your flutter app. Includes a dart interface for the Fontsource API.
+Easily add Fontsource fonts to your flutter app.
 
 ## Getting started
 
@@ -40,7 +40,3 @@ const Text(
 To use this in a package, add a configuration like normal, but don't run the fontsource cli.
 
 Packages with a fontsource configuration will automatically be included. To manually specify what packages should be scanned, provide an `include` key with a list of package names to scan.
-
-## Fontsource API
-
-The Fontsource API also has a dart interface that can be accessed through [`fontsource/api.dart`](https://pub.dev/documentation/fontsource/latest/api/api-library.html).

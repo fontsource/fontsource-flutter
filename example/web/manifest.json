@@ -1,6 +1,6 @@
 {
-    "name": "fontsource_example",
-    "short_name": "fontsource_example",
+    "name": "example",
+    "short_name": "example",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
