@@ -27,7 +27,7 @@ class AddCommand extends Command {
   @override
   final name = 'add';
   @override
-  final description = 'Add font';
+  final description = 'Add fonts';
   @override
   String get invocation =>
       '${runner!.executableName} $name [arguments] <fonts...>';
